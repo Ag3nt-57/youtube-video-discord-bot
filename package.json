@@ -1,0 +1,12 @@
+{
+  "name": "youtube-video-discord-bot",
+  "version": "1.0.0",
+  "description": "Notifies a Discord channel when infosec YouTube channels post new videos",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
